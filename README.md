@@ -1,6 +1,4 @@
-# Rails 8 Learning App (Tutorial-Based)
-
-A small Ruby on Rails 8 practice project I’m building from a YouTube tutorial series to learn the Rails stack hands-on and document real, verifiable skills.
+# Rails 8 Learning App
 
 > **Status:** in progress • Built on **Ruby 3.3.5** and **Rails 8.0.x** (development on macOS)
 
@@ -8,7 +6,6 @@ A small Ruby on Rails 8 practice project I’m building from a YouTube tutorial 
 
 ## Why this repo exists
 
-I’m applying for the **City of Garden Grove – Information Technology Programmer Analyst** role.  
 This repo shows pragmatic experience in:
 
 - **Software development:** turning requirements into working features (CRUD, routes, controllers, views).
