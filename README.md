@@ -34,4 +34,3 @@ I’m keeping the code and commit messages straightforward so reviewers can foll
 - **Rails**: 8.0.x (full-stack web framework)
 - **Database**: SQLite for dev; optional PostgreSQL
 - **JavaScript**: Import maps (Turbo + Stimulus available by default)
-- **OS**:
